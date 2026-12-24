@@ -1,0 +1,263 @@
+[
+  {
+    "id": "1",
+    "name": "زيت كرستال ذرة 1 لتر",
+    "price": 155,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "2",
+    "name": "زيت كرستال ذرة 3 لتر",
+    "price": 320,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "3",
+    "name": "زيت كرستال عباد 1 لتر",
+    "price": 120,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "4",
+    "name": "زيت كرستال عباد 3 لتر",
+    "price": 255,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "5",
+    "name": "زيت الممتاز 1 لتر",
+    "price": 95,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "6",
+    "name": "زيت صني عباد 5 لتر",
+    "price": 440,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "7",
+    "name": "زيت صني عباد 3 لتر",
+    "price": 240,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "8",
+    "name": "زيت سهر خليط 700 جرام",
+    "price": 58,
+    "category": "زيوت وسمن",
+    "emoji": "🫒",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "9",
+    "name": "سمن كرستال قشطة 3 كجم",
+    "price": 305,
+    "category": "زيوت وسمن",
+    "emoji": "🥫",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "10",
+    "name": "سمن كرستال 3 كجم",
+    "price": 305,
+    "category": "زيوت وسمن",
+    "emoji": "🥫",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "11",
+    "name": "سمن كرستال 2 كجم",
+    "price": 195,
+    "category": "زيوت وسمن",
+    "emoji": "🥫",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "12",
+    "name": "سمن كرستال صافي 1 كجم",
+    "price": 125,
+    "category": "زيوت وسمن",
+    "emoji": "🥫",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "13",
+    "name": "أرز الأمير 1 كجم",
+    "price": 35,
+    "category": "أرز ومكرونة وبقوليات",
+    "emoji": "🍚",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "14",
+    "name": "أرز التلاوي",
+    "price": 28,
+    "category": "أرز ومكرونة وبقوليات",
+    "emoji": "🍚",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "15",
+    "name": "أرز حبة حبة 1 كجم",
+    "price": 36,
+    "category": "أرز ومكرونة وبقوليات",
+    "emoji": "🍚",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "16",
+    "name": "مكرونة استار 400 جرام",
+    "price": 16,
+    "category": "أرز ومكرونة وبقوليات",
+    "emoji": "🍝",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "17",
+    "name": "مكرونة استار 1 كجم",
+    "price": 38,
+    "category": "أرز ومكرونة وبقوليات",
+    "emoji": "🍝",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "18",
+    "name": "أوكسي أوتوماتيك مسحوق 9 كجم",
+    "price": 495,
+    "category": "منظفات",
+    "emoji": "🧼",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "19",
+    "name": "أوكسي أوتوماتيك مسحوق 5 كجم",
+    "price": 320,
+    "category": "منظفات",
+    "emoji": "🧼",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "20",
+    "name": "أوكسي أوتوماتيك مسحوق 3 كجم",
+    "price": 200,
+    "category": "منظفات",
+    "emoji": "🧼",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "21",
+    "name": "أوكسي سائل مواعين 600 جم",
+    "price": 45,
+    "category": "منظفات",
+    "emoji": "🧴",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "22",
+    "name": "أوكسي سائل مواعين 1 لتر",
+    "price": 60,
+    "category": "منظفات",
+    "emoji": "🧴",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "23",
+    "name": "بريل سائل مواعين 600 جم",
+    "price": 50,
+    "category": "منظفات",
+    "emoji": "🧴",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "24",
+    "name": "بريل سائل مواعين 1 لتر",
+    "price": 70,
+    "category": "منظفات",
+    "emoji": "🧴",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "25",
+    "name": "بريل سائل مواعين 4 لتر",
+    "price": 175,
+    "category": "منظفات",
+    "emoji": "🧴",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "26",
+    "name": "فيبا 4 لتر و600",
+    "price": 185,
+    "category": "منظفات",
+    "emoji": "🧴",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "27",
+    "name": "أوكسي بلاك 4 لتر",
+    "price": 400,
+    "category": "منظفات",
+    "emoji": "🧴",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "28",
+    "name": "صابون دورو 4 قطع",
+    "price": 110,
+    "category": "منظفات",
+    "emoji": "🧼",
+    "image": "",
+    "active": true
+  },
+  {
+    "id": "29",
+    "name": "صابون ديتول 4 قطع",
+    "price": 120,
+    "category": "منظفات",
+    "emoji": "🧼",
+    "image": "",
+    "active": true
+  }
+]
